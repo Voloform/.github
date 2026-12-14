@@ -1,0 +1,51 @@
+name: Feature
+description: User-facing or system capability delivering clear value
+title: "[FEATURE] "
+labels: ["feature"]
+body:
+  - type: input
+    id: epic-link
+    attributes:
+      label: Parent Epic
+      description: Link or issue number of the parent epic (e.g., #12)
+      placeholder: "#12"
+    validations:
+      required: false
+
+  - type: textarea
+    id: user-story
+    attributes:
+      label: Problem / User Story
+      description: Who is this for, what do they want, and why?
+      value: "As a **[user/role]**, I want to **[action]** so that **[benefit]**."
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: Describe how the feature should behave and fit into the system.
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Given [context], when [action], then [expected result]
+        - [ ] Edge cases and error states handled
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - Medium
+        - High
+        - Low
+    validations:
+      required: false

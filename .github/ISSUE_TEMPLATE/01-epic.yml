@@ -1,0 +1,39 @@
+name: Epic
+description: Large, multi-part initiative grouping related features and tasks
+title: "[EPIC] "
+labels: ["epic"]
+body:
+  - type: textarea
+    id: overview
+    attributes:
+      label: Overview & Goal
+      description: What outcome are we aiming for, and why does it matter?
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope & Child Work
+      description: List the features or issues that belong to this epic.
+      value: |
+        - [ ] Feature / Issue #1
+        - [ ] Feature / Issue #2
+    validations:
+      required: false
+
+  - type: textarea
+    id: dependencies-risks
+    attributes:
+      label: Dependencies & Risks
+      description: Note any external blockers, dependencies, or open questions.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: dod
+    attributes:
+      label: Definition of Done
+      options:
+        - label: All child features/tasks completed and verified
+        - label: Documentation updated

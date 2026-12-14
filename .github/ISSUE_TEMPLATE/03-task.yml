@@ -1,0 +1,39 @@
+name: Task
+description: Focused, actionable unit of technical or operational work
+title: "[TASK] "
+labels: ["task"]
+body:
+  - type: input
+    id: parent-issue
+    attributes:
+      label: Parent Feature / Epic
+      description: Link or issue number of the parent issue
+      placeholder: "#34"
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Background details, links, or technical notes.
+    validations:
+      required: false
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: What Needs to Be Done
+      value: |
+        - [ ] Step 1
+        - [ ] Step 2
+    validations:
+      required: true
+
+  - type: textarea
+    id: verification
+    attributes:
+      label: Verification
+      description: How will we know this task is complete (tests, logs, manual check)?
+    validations:
+      required: true
